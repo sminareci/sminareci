@@ -10,6 +10,7 @@ Health economist and real-world evidence (RWE) analytics leader with 15+ years i
 | [Claims Cost SQL](https://github.com/sminareci/claims-cost-sql) | Where does Tennessee Medicare outpatient spending concentrate? | SQL aggregation, ranking, window functions | SQLite, SQL, pandas |
 | [Survival RWE](https://github.com/sminareci/survival-rwe-cox) | Is sex associated with survival after adjustment? | Kaplan-Meier, Cox PH, Schoenfeld residuals | Python, lifelines |
 | [CEA Markov Model](https://github.com/sminareci/cea-markov-model) | Is colorectal cancer screening cost-effective? | 3-state Markov cohort, ICER, one-way SA, PSA, CEAC | Python, numpy, pandas |
+| [TN Outpatient Dashboard](https://tn-outpatient-spending.streamlit.app) | Interactive dashboard of Tennessee Medicare outpatient spending | Streamlit, pandas |
 
 ## Skills
 
