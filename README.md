@@ -11,7 +11,7 @@ Health economist and real-world evidence (RWE) analytics leader with 15+ years i
 | [Survival RWE](https://github.com/sminareci/survival-rwe-cox) | Is sex associated with survival after adjustment? | Kaplan-Meier, Cox PH, Schoenfeld residuals | Python, lifelines |
 | [CEA Markov Model](https://github.com/sminareci/cea-markov-model) | Is colorectal cancer screening cost-effective? | 3-state Markov cohort, ICER, one-way SA, PSA, CEAC | Python, numpy, pandas |
 | [TN Outpatient Dashboard](https://tn-outpatient-spending.streamlit.app) | Where does Tennessee Medicare outpatient spending concentrate? | Interactive dashboard, filtering, KPI metrics | Streamlit, pandas |
-| [HEOR Meta-Analysis](https://github.com/<your-username>/heor-meta-analysis) | Does BCG vaccination reduce TB risk, and how consistent is the evidence? | Systematic review, fixed/random-effects pooling, I², Egger's test | Python, statsmodels, scipy |
+| [HEOR Meta-Analysis](https://github.com/sminareci/heor-meta-analysis) | Does BCG vaccination reduce TB risk, and how consistent is the evidence? | Systematic review, fixed/random-effects pooling, I², Egger's test | Python, statsmodels, scipy |
 
 ## Skills
 
